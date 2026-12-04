@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-02T12:51:00",
+ "exported": "2026-12-04T09:59:49",
  "source": "Riegos de casa (web en GitHub)",
  "plants": {
   "albahaca-esqueje": {
@@ -1666,6 +1666,16 @@
    "planned": false,
    "auto": false,
    "created": "2026-12-02T11:51:00.149Z"
+  },
+  "lmx8r6280z94u": {
+   "plant": "romero",
+   "type": "riego",
+   "date": "2026-12-04",
+   "fert": false,
+   "note": "",
+   "planned": false,
+   "auto": false,
+   "created": "2026-12-04T08:59:49.056Z"
   }
  },
  "settings": {
